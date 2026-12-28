@@ -1,0 +1,8 @@
+{
+  "name": "bb2",
+  "compatibility_date": "2026-12-28",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "yskagames.com/bb2*", "zone_name": "yskagames.com" }],
+  "workers_dev": false,
+  "preview_urls": false
+}
